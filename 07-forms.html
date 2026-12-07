@@ -1,0 +1,80 @@
+<!--
+
+<form> — membuat formulir untuk mengumpulkan data pengguna.
+action — menentukan tujuan pengiriman data formulir.
+method — menentukan metode pengiriman data, seperti GET atau POST.
+<label> — memberikan keterangan untuk input.
+<input> — membuat kolom untuk memasukkan data.
+type="text" — membuat kolom input berupa teks.
+type="email" — membuat kolom input untuk alamat email.
+type="password" — membuat kolom input untuk kata sandi.
+type="date" — membuat kolom untuk memilih tanggal.
+<select> — membuat pilihan berbentuk dropdown.
+<option> — membuat pilihan di dalam dropdown.
+<textarea> — membuat kolom teks yang dapat menampung banyak tulisan.
+<button> — membuat tombol.
+type="submit" — membuat tombol untuk mengirim formulir.
+type="reset" — membuat tombol untuk mengosongkan formulir.
+for — menghubungkan label dengan input berdasarkan ID.
+id — memberikan identitas unik pada elemen HTML.
+name — menentukan nama data yang dikirim saat formulir disubmit.
+
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Forms</title>
+</head>
+<body>
+
+    <h1>Learning HTML Forms</h1>
+
+    <h2>Registration Form</h2>
+
+    <form action="#" method="post">
+
+        <label for="name">Full Name:</label>
+        <input type="text" id="name" name="name">
+
+        <br><br>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email">
+
+        <br><br>
+
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password">
+
+        <br><br>
+
+        <label for="birthdate">Date of Birth:</label>
+        <input type="date" id="birthdate" name="birthdate">
+
+        <br><br>
+
+        <label for="gender">Gender:</label>
+        <select id="gender" name="gender">
+            <option value="">Select Gender</option>
+            <option value="male">Male</option>
+            <option value="female">Female</option>
+        </select>
+
+        <br><br>
+
+        <label for="message">Message:</label>
+        <br>
+        <textarea id="message" name="message" rows="4" cols="30"></textarea>
+
+        <br><br>
+
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+
+    </form>
+
+</body>
+</html>
