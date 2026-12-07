@@ -1,5 +1,3 @@
-# html-fundamentals
-
 # HTML Fundamentals
 
 Welcome to my HTML learning repository!
