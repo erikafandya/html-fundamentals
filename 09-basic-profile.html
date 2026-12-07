@@ -1,0 +1,125 @@
+<!--
+
+- <h1> — membuat judul utama halaman profil.
+- <h2> — membuat subjudul untuk setiap bagian profil.
+- <p> — membuat paragraf atau deskripsi diri.
+- <strong> — menandai teks penting, biasanya tampil tebal.
+- <img> — menampilkan foto atau gambar profil.
+- <ul> — membuat daftar tanpa nomor.
+- <ol> — membuat daftar berurutan.
+- <li> — membuat item dalam daftar.
+- <table> — membuat tabel untuk menampilkan data.
+- <tr> — membuat baris tabel.
+- <th> — membuat judul kolom tabel.
+- <td> — membuat sel data tabel.
+- <a> — membuat tautan menuju halaman lain.
+- <form> — membuat formulir untuk mengumpulkan data.
+- <input> — membuat kolom untuk memasukkan data.
+- <textarea> — membuat kolom untuk pesan panjang.
+- <button> — membuat tombol interaksi.
+
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Basic Profile</title>
+</head>
+<body>
+
+    <h1>Erika Fandya</h1>
+
+    <h2>About Me</h2>
+
+    <img
+        src="https://placehold.co/200x200"
+        alt="My Profile Picture"
+        width="200"
+        height="200"
+    >
+
+    <p>
+        Hello! My name is <strong>Erika Fandya</strong>.
+        I am learning HTML and web development.
+        I am interested in technology and digital skills.
+    </p>
+
+    <h2>My Hobbies</h2>
+
+    <ul>
+        <li>Reading</li>
+        <li>Learning new skills</li>
+        <li>Exploring technology</li>
+        <li>Listening to music</li>
+    </ul>
+
+    <h2>My Daily Activities</h2>
+
+    <ol>
+        <li>Wake up</li>
+        <li>Study HTML</li>
+        <li>Practice coding</li>
+        <li>Learn something new</li>
+    </ol>
+
+    <h2>My Skills</h2>
+
+    <table border="1">
+        <tr>
+            <th>Skill</th>
+            <th>Level</th>
+        </tr>
+
+        <tr>
+            <td>HTML</td>
+            <td>Beginner</td>
+        </tr>
+
+        <tr>
+            <td>CSS</td>
+            <td>Beginner</td>
+        </tr>
+
+        <tr>
+            <td>JavaScript</td>
+            <td>Learning</td>
+        </tr>
+    </table>
+
+    <h2>My Favorite Website</h2>
+
+    <p>
+        Visit my favorite learning platform:
+        <a href="https://www.w3schools.com/" target="_blank">
+            W3Schools
+        </a>
+    </p>
+
+    <h2>Contact Me</h2>
+
+    <form action="#" method="post">
+
+        <label for="name">Your Name:</label>
+        <input type="text" id="name" name="name">
+
+        <br><br>
+
+        <label for="email">Your Email:</label>
+        <input type="email" id="email" name="email">
+
+        <br><br>
+
+        <label for="message">Your Message:</label>
+        <br>
+        <textarea id="message" name="message" rows="4" cols="30"></textarea>
+
+        <br><br>
+
+        <button type="submit">Send Message</button>
+
+    </form>
+
+</body>
+</html>
